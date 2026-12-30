@@ -84,6 +84,9 @@ this engineering qualification does not add policy-update efficacy evidence.
 Python 3.12 is the validated environment. The numerical dependencies are pinned
 in [requirements-analysis.txt](requirements-analysis.txt).
 
+These pins record the environment of the saved results, and some have known security advisories.
+Use them only to reproduce, in an isolated environment, never in production.
+
 ```bash
 python -m pip install -r requirements-analysis.txt
 python -m unittest discover -s tests -v
