@@ -84,8 +84,10 @@ this engineering qualification does not add policy-update efficacy evidence.
 Python 3.12 is the validated environment. The numerical dependencies are pinned
 in [requirements-analysis.txt](requirements-analysis.txt).
 
-These pins record the environment of the saved results, and some have known security advisories.
-Use them only to reproduce, in an isolated environment, never in production.
+Pillow moved from 12.3.0 to 13.0.0 after security advisories. The tests and the
+regenerated figure facts match with it. The release archive keeps the original
+`requirements-analysis.txt` of the saved results, with 12.3.0; use that one only to
+reproduce, in an isolated environment, never in production.
 
 ```bash
 python -m pip install -r requirements-analysis.txt
